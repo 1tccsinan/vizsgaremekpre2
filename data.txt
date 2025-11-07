@@ -1,0 +1,6 @@
+nev;tantargy;jegy
+Tibi;matematika;4
+Tibi;testneveles;1
+Armand;matematika;2
+Alex;informatika;5
+Armand;testneveles;5
